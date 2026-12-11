@@ -22,6 +22,8 @@ Claudeの「成果物」は、会話の中でClaudeが作り、人が同じ画�
 - Design：Web画面やバナーなどのデザイン
 - Motion：解説用のアニメーション動画
 
+この7つは公式には「テンプレート」と呼ばれます。テンプレートを使わずにClaudeに作らせた自作ツールやミニアプリも、成果物として作れます。
+
 イメージとしては、SheetsがExcelやGoogleスプレッドシート、WhiteboardsがMiroやFigJam、DocsがWordやGoogleドキュメント、SlidesがPowerPointにあたります。Claudeの中に、ひと通りのオフィスツールがそろったと考えると分かりやすいでしょう。なお、使えるプランはタイプごとに異なり、DocsはFreeプランでも使えますが、Sheets・Whiteboards・Dataは有料プランのみ、MotionはTeam / Enterpriseプランのみ（ベータ）です。
 
 成果物のまわりでは、会議にClaudeを参加させて話しながらDocsやWhiteboardsを作れる **Claude Meetings**（ベータ、Team / Enterpriseプラン、Google Meet対応）や、Claudeに作らせた自作ツール（7種類のテンプレート以外）をデスクトップのアプリとしてインストールできる機能（ベータ）も登場しています。
