@@ -119,13 +119,13 @@ AIが表や文書を作る機能は各社から出ていますが、大きく2�
 ### AIチャットの中に作業場所を作るタイプ
 
 - ChatGPT（OpenAI）：2026年9月にSpace・Pages・Slidesを発表。人とエージェントの共有ワークスペースで、文書やスライドを共同編集できます。独立した表計算製品はまだ発表されていません（ExcelとGoogleスプレッドシート用のアドインは提供されています）。7月にはChatGPT Workも登場しています
-- AWS Quick（Amazon）：2026年11月30日にQuick Docs・Quick Sheets・Quick Slidesを発表。ChatGPTと同じく人とAIエージェントが同じファイルを編集する前提の製品で、Quick Docsは12月、Quick SheetsとQuick Slidesは2027年1月にプレビュー開始予定です
+- AWS Quick（Amazon）：2026年11月30日にQuick Docs・Quick Sheets・Quick Slidesを発表。ChatGPTと同じく人とAIエージェントが同じファイルを編集する前提の製品で、エージェントの編集は提案として表示されます。Quick Docsは12月、Quick SheetsとQuick Slidesは2027年1月にプレビュー開始予定です
 - Claude：今回のSheetsとWhiteboards。このタイプの中では、共有ホワイトボードまで備えている点が特徴です（MiroやFigJamなど専用のホワイトボードツールにもAI機能はあります）
 
 ### 既存のオフィスアプリにAIを入れるタイプ
 
-- Gemini in Googleスプレッドシート（Google）：2026年4月から、1つの指示でピボットや数式、グラフを含む表全体を作れるようになりました。当初は英語のみでしたが、2026年6月に日本語を含む28言語に広がりました
-- Excelのエージェントモード（Microsoft）：Copilotがブックを直接作成・編集します。Copilotを使えるMicrosoft 365のサブスクリプション（Premiumや法人向けCopilotなど）が必要です
+- Gemini in Googleスプレッドシート（Google）：2026年4月から、1つの指示でピボットや数式、グラフを含む表全体を作れるようになりました。当初は英語のみでしたが、2026年6月に日本語を含む28言語が追加されました
+- Copilot in Excel（Microsoft。旧称エージェントモード）：編集モードでCopilotがブックを直接作成・編集します。Windows・Mac・Webで使えます。Copilotを使えるMicrosoft 365のサブスクリプション（Premiumや法人向けCopilotなど）が必要です
 
 選ぶときは、普段どこで作業しているかで考えるのが近道です。日ごろClaudeで作業しているならClaude Sheets、ExcelやGoogleスプレッドシートが仕事の中心ならそのアプリのAI機能が自然です。また、Claude SheetsとWhiteboardsは有料プラン限定なので、体験会などで扱う場合は参加者のプランを事前に確認しておきましょう。
 
