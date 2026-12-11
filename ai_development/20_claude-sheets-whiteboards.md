@@ -120,8 +120,8 @@ AIが表や文書を作る機能は各社から出ていますが、大きく2�
 
 ### AIチャットの中に作業場所を作るタイプ
 
-- ChatGPT（OpenAI）：2026年9月にSpace・Pages・Slidesを発表。人とエージェントの共有ワークスペースで、文書やスライドを共同編集できます。独立した表計算製品はまだ発表されていません（ExcelとGoogleスプレッドシート用のアドインは提供されています）。7月にはChatGPT Workも登場しています
-- AWS Quick（Amazon）：2026年11月30日にQuick Docs・Quick Sheets・Quick Slidesを発表。ChatGPTと同じく人とAIエージェントが同じファイルを編集する前提の製品で、エージェントの編集は提案として表示されます。Quick Docsは12月、Quick SheetsとQuick Slidesは2027年1月にプレビュー開始予定です
+- ChatGPT（OpenAI）：2026年9月にSpace・Pages・Slidesを発表。人とエージェントの共有ワークスペースで、文書やスライドを共同編集できます。独立した表計算製品はまだ提供されていません（ExcelとGoogleスプレッドシート用のアドインは提供されています）。7月にはChatGPT Workも登場しています
+- AWS Quick（Amazon）：2026年11月30日にQuick Docs・Quick Sheets・Quick Slidesを発表。ChatGPTと同じく人とAIエージェントが同じファイルを編集する前提の製品で、エージェントは変更履歴付きで編集でき、データ更新は出所付きの提案として表示されます。Quick Docsは12月、Quick SheetsとQuick Slidesは2027年1月にプレビュー開始予定です
 - Claude：今回のSheetsとWhiteboards。このタイプの中では、共有ホワイトボードまで備えている点が特徴です（MiroやFigJamなど専用のホワイトボードツールにもAI機能はあります）
 
 ### 既存のオフィスアプリにAIを入れるタイプ
