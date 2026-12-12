@@ -24,6 +24,8 @@ Claudeの「成果物」は、会話の中でClaudeが作り、人が同じ画�
 
 この7つは公式には「テンプレート」と呼ばれます。テンプレートを使わずにClaudeに作らせた自作ツールやミニアプリも、成果物として作れます。
 
+<img src="images/20_claude-sheets-whiteboards/seven-artifact-types.png" width="800px" alt="Claude の 7 つの成果物タイプ。数式付きの共有表 Sheets（ベータ・有料プラン）、アイデアを並べて整理する共有ボード Whiteboards（ベータ・有料プラン）、データにつないだダッシュボード Data（正式版・有料プラン、旧 Dashboards）、共同編集ドキュメント Docs、プレゼン資料 Slides、Web 画面やバナーのデザイン Design（いずれも Free を含む全プラン）、解説用のアニメーション動画 Motion（ベータ・Team / Enterprise）。それぞれの書き出し形式と置き換えのイメージを添えている">
+
 イメージとしては、SheetsがExcelやGoogleスプレッドシート、WhiteboardsがMiroやFigJam、DocsがWordやGoogleドキュメント、SlidesがPowerPointにあたります。Claudeの中に、ひと通りのオフィスツールがそろったと考えると分かりやすいでしょう。なお、使えるプランはタイプごとに異なり、DocsはFreeプランでも使えますが、Sheets・Whiteboards・Dataは有料プランのみ、MotionはTeam / Enterpriseプランのみ（ベータ）です。
 
 成果物のまわりでは、会議にClaudeを参加させて話しながらDocsやWhiteboardsを作れる **Claude Meetings**（ベータ、Team / Enterpriseプラン、Google Meet対応）や、Claudeに作らせた自作ツール（7種類のテンプレート以外）をデスクトップのアプリとしてインストールできる機能（ベータ）も登場しています。
@@ -60,6 +62,8 @@ Claude Whiteboardsは、話す・打ち込む・手描きするといった方�
 Whiteboardsの整理は、ボードに書かれた内容だけをもとに行われます。メールやカレンダーなど、接続しているアプリの情報は参照しないので、必要な情報はボードに書き出しておきましょう。
 
 ## ハンズオン1：体験会の参加管理表をSheetsで作る
+
+<img src="images/20_claude-sheets-whiteboards/handson-sheets-flow.png" width="800px" alt="ハンズオン1の流れ。1 CSV から表を作ってもらう、2 欠席 2 回以上を色付け（青木さん・上田さんの行）、3 変更の枠表示と Undo を試す、4 上田さんの第 3 回を自分で出席に書き換え（色付けは青木さんだけ、第 3 回の欠席率は 50% から 25% に）、5 .xlsx でダウンロードして手元のアプリで開く">
 
 Web技術体験会の出欠記録から、回ごとの参加人数と欠席率を集計する表を作ってみます。実在の個人情報は使わず、次の架空データで試してください。
 
@@ -117,6 +121,8 @@ Claudeが変更したセルが枠で囲まれて表示されるはずです。�
 ## 他社サービスとの比較
 
 AIが表や文書を作る機能は各社から出ていますが、大きく2つの方向に分かれます。
+
+<img src="images/20_claude-sheets-whiteboards/ai-office-landscape.png" width="800px" alt="AI が表や文書を作るサービスの 2 つの方向。AI チャットの中に作業場所を作るタイプは Claude Sheets / Whiteboards、ChatGPT の Space・Pages・Slides、AWS Quick Docs / Sheets / Slides。既存のオフィスアプリに AI を入れるタイプは Gemini in Google スプレッドシート、Copilot in Excel、Claude for Excel">
 
 ### AIチャットの中に作業場所を作るタイプ
 
